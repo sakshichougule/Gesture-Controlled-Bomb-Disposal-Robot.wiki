@@ -1,1 +1,1 @@
-# Welcome to the project: Gesture-Controlled-Bomb-Disposal-Robot wiki!
+# Welcome to the project: Gesture-Controlled-Bomb-Disposal-Robot!
